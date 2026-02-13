@@ -1,0 +1,14 @@
+#ignora la carpeta log
+logs/
+#ignorar los archivos que tengan extension .log
+*.log
+#ignorar los archivos .env
+.env
+#ignorar un archivo especifico
+app.js
+*.pdf
+#ignorar todos los pdf menos importante.pdf
+!importante.pdf
+#ignoew todas los txt de la carpeta docs
+docs/*.txt
+notas_privadas.txt
